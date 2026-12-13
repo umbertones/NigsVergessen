@@ -1,4 +1,10 @@
+# Niemals Credentials committen!
 .ht_cred.php
 __pycache__/
 *.pyc
 index_dev.php
+
+# db_admin Tool: lokale Artefakte
+db_admin/.venv/
+db_admin/build/
+db_admin/dist/

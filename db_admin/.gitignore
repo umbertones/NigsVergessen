@@ -1,0 +1,8 @@
+# Niemals Credentials committen!
+.ht_cred.php
+
+# Lokale Artefakte
+.venv/
+build/
+dist/
+__pycache__/

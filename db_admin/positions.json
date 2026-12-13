@@ -1,0 +1,25 @@
+{
+  "positions": [
+    {"id": 1, "name": "Obst-Gemüse"},
+    {"id": 2, "name": "Getränke"},
+    {"id": 3, "name": "Haferflocken"},
+    {"id": 4, "name": "Drogerie"},
+    {"id": 5, "name": "Tiere"},
+    {"id": 6, "name": "Bio"},
+    {"id": 7, "name": "Backwaren-Nüsse"},
+    {"id": 8, "name": "Reinigungsmittel"},
+    {"id": 9, "name": "Nudeln-Reis"},
+    {"id": 10, "name": "Konserven-Haushaltswaren"},
+    {"id": 11, "name": "Wurst"},
+    {"id": 12, "name": "Fisch"},
+    {"id": 13, "name": "Käse"},
+    {"id": 14, "name": "Wein"},
+    {"id": 15, "name": "Maultaschen"},
+    {"id": 16, "name": "Joghurt"},
+    {"id": 17, "name": "MinusL"},
+    {"id": 18, "name": "Schreibwaren"},
+    {"id": 19, "name": "Süsskram"},
+    {"id": 20, "name": "Klamotten"},
+    {"id": 21, "name": "TK-Ware"}
+  ]
+}

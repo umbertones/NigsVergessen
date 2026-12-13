@@ -1,0 +1,10 @@
+<?php
+// Vorlage für die Datenbank-Credentials.
+// Kopiere diese Datei zu ".ht_cred.php" und trage die echten Werte ein.
+// .ht_cred.php wird NIEMALS committed (siehe .gitignore)!
+$dbserver = 'DEIN_DB_HOST';      // z.B. 'localhost' oder '192.168.1.100'
+$database = 'DEIN_DB_NAME';      // Datenbankname
+$table    = 'DEIN_TABELLENNAME'; // Tabellenname (Standard: 'Einkaufsliste')
+$user     = 'DEIN_BENUTZERNAME';  // MySQL-Benutzer
+$pw       = 'DEIN_PASSWORT';     // MySQL-Passwort
+?>
