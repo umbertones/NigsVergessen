@@ -5,8 +5,7 @@ Der Datentransfer ist schlank, daß im Supermarkt auch eine Edge-Verbindung (mit
 Dateien:
 - index.php - die App (single php-Script)
 - lischde.css - Stylesheet
-- index_dev.php - Entwicklungsstand (noch nicht produktiv), lädt nv.js
-- nv.js - JavaScript für index_dev.php
+- nv.js - JavaScript (wird nur vom lokalen Entwicklungsstand index_dev.php geladen; index_dev.php liegt nicht im Repo, siehe .gitignore)
 - db_admin.py - Datenbank-Administration als Tkinter-GUI (s.u.)
 - init.sql - legt Datenbank und leere Tabelle an (Erststart, siehe Voraussetzungen)
 - .ht_cred.php - Zugangsdaten in den Variablen $dbserver, $user, $pw, $database, $table. Durch den Punkt am Dateinamen wird die Datei von einem xAMP-Server üblicherweise nicht ausgeliefert. Liegt NICHT im Git-Repo (.gitignore) und darf nie committet werden!
