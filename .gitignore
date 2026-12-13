@@ -4,6 +4,9 @@ __pycache__/
 *.pyc
 index_dev.php
 
+# db_admin.py an der Wurzel liegt nicht mehr im Repo (Tool liegt in db_admin/)
+/db_admin.py
+
 # db_admin Tool: lokale Artefakte
 db_admin/.venv/
 db_admin/build/

@@ -6,8 +6,8 @@ Dateien:
 - index.php - die App (single php-Script)
 - lischde.css - Stylesheet
 - nv.js - JavaScript (wird nur vom lokalen Entwicklungsstand index_dev.php geladen; index_dev.php liegt nicht im Repo, siehe .gitignore)
-- db_admin.py - Datenbank-Administration als Tkinter-GUI (s.u.)
 - init.sql - legt Datenbank und leere Tabelle an (Erststart, siehe Voraussetzungen)
+- db_admin/ - Datenbank-Administration als Tkinter-GUI (eigenes Unterverzeichnis; Doku in db_admin/Doku.md, Credential-Vorlage in db_admin/.ht_cred.php.example)
 - .ht_cred.php - Zugangsdaten in den Variablen $dbserver, $user, $pw, $database, $table. Durch den Punkt am Dateinamen wird die Datei von einem xAMP-Server üblicherweise nicht ausgeliefert. Liegt NICHT im Git-Repo (.gitignore) und darf nie committet werden!
 
 Voraussetzungen: ein xAMP-Server. Darauf legt man die Dateien in ein Verzeichnis, Zugriffsschutz auf das Verzeichnis über den xAMP-Server (siehe dort).
@@ -40,8 +40,7 @@ In den Statistiken (?hinzu=2 bzw. ?hinzu=4) sieht man alle Artikel mit Wieoft un
 Zwei Ebenen (Daheim / Ferienhaus):
 Parameter ebene=1 (Daheim, Default) bzw. ebene=2 (Ferienhaus). Die Ebene ist als Bitmuster in der Spalte Aktiv abgelegt (1=Daheim, 2=Ferienhaus, 3=auf beiden Listen). Alle Links und das Formular führen ebene mit; der Link oben rechts wechselt zur anderen Ebene und behält dabei den aktuellen Modus bei. "Gekauft" löscht nur das Bit der aktuellen Ebene - ein Artikel mit Aktiv=3 bleibt nach dem Einkauf daheim also auf der Ferienhaus-Liste. Die Statistik ist global, Wieoft und LastUsed gelten pro Artikel, nicht pro Ebene.
 
-db_admin.py:
-Tkinter-GUI zur Pflege der Tabelle; liest die Zugangsdaten aus .ht_cred.php. Funktionen: Anzeigen, Subtext-Suche, Sortieren per Klick auf die Spaltenüberschrift, Umbenennen, Löschen, Merge mehrerer Einträge, Position (woimladen) setzen, Aktiv-Status 1-3 setzen (Bitmuster siehe oben), Doppelfilter. Der Hinweis zu MySQL 8.4 (mysql_native_password) steht im Docstring.
+Die frühere db_admin.py an der Repo-Wurzel ist entfernt und per .gitignore ausgeschlossen (/db_admin.py). Das Admin-Tool liegt im Unterordner db_admin/ — Credentials dort nur als Vorlage (db_admin/.ht_cred.php.example), die echte .ht_cred.php wird nie committet.
 
 TODO:
 - ein Konzept für die Menge (aktuell immer 1)
