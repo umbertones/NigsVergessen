@@ -8,6 +8,7 @@ Dateien:
 - index_dev.php - Entwicklungsstand (noch nicht produktiv), lädt nv.js
 - nv.js - JavaScript für index_dev.php
 - db_admin.py - Datenbank-Administration als Tkinter-GUI (s.u.)
+- init.sql - legt Datenbank und leere Tabelle an (Erststart, siehe Voraussetzungen)
 - .ht_cred.php - Zugangsdaten in den Variablen $dbserver, $user, $pw, $database, $table. Durch den Punkt am Dateinamen wird die Datei von einem xAMP-Server üblicherweise nicht ausgeliefert. Liegt NICHT im Git-Repo (.gitignore) und darf nie committet werden!
 
 Voraussetzungen: ein xAMP-Server. Darauf legt man die Dateien in ein Verzeichnis, Zugriffsschutz auf das Verzeichnis über den xAMP-Server (siehe dort).
@@ -24,7 +25,7 @@ Auf einer MYSQL-Datenbank auf dem xAMP-Server muss die Tabelle angelegt sein (Na
     woimladen INT NULL               -- Position im Laden, die Liste wird danach sortiert
   );
 
-(TODO: PHP-Funktion init, die die leere Tabelle erstellt)
+Zum Anlegen genügt: `mysql -u root -p < init.sql` (legt die Datenbank `nigsverg` und die leere Tabelle `standard` an). DB-User und Grants werden separat vergeben (Beispiel als Kommentar in init.sql), die Zugangsdaten trägt man in .ht_cred.php ein.
 
 Bedienung im Show-Modus (Aufruf ohne Parameter bzw. ?ebene=1):
 - Ganz oben "Liste aktualisieren", quasi der Home-Button.
